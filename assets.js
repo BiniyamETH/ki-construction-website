@@ -748,7 +748,7 @@
     "footer.sales": "የሽያጭ ቡድን:",
     "footer.pobox": "ፖ.ሳ.ቁ. 1000፣ አዲስ አበባ",
     "footer.copyright": "&copy; <span id=\"yr\">2019</span> ዓ.ም KI Construction Materials Importer። መብቱ በሕግ የተጠበቀ ነው።",
-    "footer.velora": "ድረ-ገጹ በ Velora Software የተሠራ",
+    "footer.velora": "በ Velora Software የተሠራ",
     "fab.aria": "በWhatsApp ያነጋግሩን"
   }};
 
